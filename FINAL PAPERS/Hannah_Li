@@ -1,16 +1,16 @@
-##Customizable Student Task Tracker
+## Customizable Student Task Tracker
 Hannah Li, Fall 2026
 
-##Abstract
+## Abstract
 This paper offers a solution to a common issue many students face: not having one central platform to manage assignments, tasks, meetings, events, and other due dates and commitments. The outlined project will enable students to keep track of all the classes, organizations, interviews, and other commitments they have to balance through a customizable task tracker that can connect to external calendars and trackers to keep everything streamlined and in one place. By using an open source project model and encouraging community engagement and self-hosting capability, the project aims to continue growing to suit students’ constantly evolving needs.
 
-##Introduction
+## Introduction
 College students usually balance multiple commitments: assignments, exams, meetings, club events, interviews, work, and personal tasks. Due to this, students often have difficulty organizing all their commitments in one place; tasks are often split up between different websites and apps, making it hard for students to stay organized. Additionally, tracking their to-do list across multiple different applications is time-consuming and makes it easier to miss important deadlines coming up. This project provides an easy way for students to track all their commitments on a daily, weekly, monthly, and long-term basis by automatically pulling data from multiple applications, as well as providing an option for them to manually enter tasks/events. This gives students one spot to look at all their commitments so they can plan ahead and stay organized.
 
-##Purpose
+## Purpose
 The purpose of this project is for students to have a platform that they can customize to their personal task-tracking needs. For example, students who are involved in many RSOs may need to connect the platform to applications such as Google Calendar where many RSOs post their events. Other students who want a way to manage their social obligations may want to connect their tracker with Partiful to keep track of everything they have RSVP’ed to. The majority of schools use Canvas to post assignments, so students can connect to Canvas to keep track of all their assignments. By allowing students to freely choose which scheduling apps they can connect to, it allows freedom for anyone to use the platform without being limited by what other calendars/trackers they use.
 
-##Key Features
+## Key Features
 - Calendar format: Students will be able to choose if they want to view their day, week, month, or year. This allows them to see everything they have planned for the day at a glance and gives them the ability to plan ahead.
 - Multi-platform integration: Students can choose to give the platform access to other calendar/task-tracking platforms such as Canvas, Google Calendar, Calendly, Outlook, Partiful, Notion, Zoom/Teams, etc., and the app will automatically detect new tasks added to those applications and update in real-time. This ensures students don’t accidentally miss any tasks/events/meetings when manually entering, and saves time.
 - Manual task-adding feature: The app will also allow students to manually enter any tasks, meetings, or events that they have.
@@ -18,51 +18,51 @@ The purpose of this project is for students to have a platform that they can cus
 - Progress tracker: Students will be able to mark tasks as not started, in progress, and completed. This will also make organization and keeping track of tasks easier.
 
 
-##Project Overview
+## Project Overview
 
-###Planning and Design
+### Planning and Design
 -Identify core features
 -Create wireframes
 -Plan MongoDB database structure
-###Backend Development
+### Backend Development
 -Set up Node.js and Express.js and connect MongoDB
 -Create API routes for users and tasks
-###Task Management
+### Task Management
 -Build the ability to create, edit, and manage tasks
 -Implement task statuses
-###Frontend Development
+### Frontend Development
 -Build React interface
 -Add calendar views, task lists, and navigation
 -Add color-coding and event organization
-###API Integrations
+### API Integrations
 -Connect external applications
 -Implement data synchronization
-###Integration and Refining
+### Integration and Refining
 -Connect frontend and backend
 -Test data flow and address errors
 -Test API connections
 -Check data accuracy
 -Debugging
-###Finalization and Deployment
+### Finalization and Deployment
 -Final tests and fixes
 -Polish UI design
 -Deploy application
 
-##Project Management
+## Project Management
 This project will follow an open source project model; the MERN source code will be published on GitHub with information on how to download, install, configure, and run the application, along with documentation on the purpose of the project, guidelines, and contribution tracking. The project will use an open-source license to allow other people to modify and improve the project. The project will also encourage local installation by providing instructions on how users can install the MERN stack and configure their own database and API connections. This would prioritize data privacy and ownership by giving users control over where their data is stored and what applications get access to their data, as well as make it more customizable to the user.
 
 Making the project open-source will also open opportunities for community collaboration. Other developers and students would be able to submit bug fixes and contribute code, as well as suggest features that they would want to see. They could also test new features and report any bugs or self-hosting issues, and create new integrations for more external platforms based on user need. Students from different universities would also be able to share ideas, designs, and university-specific improvements to keep expanding the platform.
 
 Having community collaborators and contributors can also help manage entropic technical debt through code reviews, spotting bugs and suggesting fixes, and constantly bringing in new ideas as platforms and technologies evolve. Internally, this could also be managed by regularly reviewing and updating packages and documenting changes. However, having many community members adding to the code can also cause issues due to inconsistent or incompatible additions. This could be managed by adding guidelines and an in-depth review of any suggestions before merging. Additionally, it is important to ensure documentation of any changes so other contributors can understand what is happening in the code and make it easier to fix any future issues. To manage technical debt arising from API changes and integration complexity, integration modules should be separate and imported data should be standardized.
 
-##Practical Considerations
+## Practical Considerations
 Three main issues that the platform could run into upon release would be synchronization, API access, and self-hosting problems. Not every service supports real-time updates, so it may be difficult to have tasks automatically update in the tracker when they update in connected platforms. Additionally, some platforms might require approval, specific permissions, or institution-managed access. Therefore, a realistic first release should prioritize manual task management and a small number of well-supported integrations. Many students also may not have prior experience with GitHub and/or self hosting, so the open-source project should also include clear setup guides, secure configuration, and backup instructions.
 
-##Conclusion
+## Conclusion
 Overall, the task tracker focuses on giving as much control to the student as possible, allowing them to customize the tracker to their individual needs, depending on their schedule and commitments. By following an open source project model, the project encourages community collaboration and contributions to ensure that the tracker continues to meet students’ needs as they evolve. Using this tracker, students can stay organized in the way that fits best with their lifestyle and priorities.
 
 
-##References
+## References
 Moore, Dan (2025). “Building A Self-hostable Product” https://fusionauth.io/blog/building-self-hostable-application.
 
 Haddad, Ibrahim (2023). “Recommended Practices for Hosting and Managing Open Source Projects on GitHub” The Linux Foundation. http://doi.org/10.70828/ZFWQ4969
