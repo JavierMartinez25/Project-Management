@@ -10,7 +10,7 @@ The goal of this project, then, is to design an open-source digital air quality 
 
 ### Concept
 
-| ![](https://user-images.githubusercontent.com/38323286/233691025-55deb1db-3e35-4589-8c55-4f859f8e41cd.jpg) | 
+| ![](Kenneth_Shelton_Concept.png) | 
 | :--: |
 | <b>Figure 1.</b> Air Maps concept. |
 
@@ -72,7 +72,7 @@ Adding new locations is Air Maps' most repeatable task, so this will be its main
 5. Add more data, if necessary.
 6. Quality assurance: Contributors validate ingested data, update documentation, and pass a maintainer review before merging.
 
-| ![](https://user-images.githubusercontent.com/38323286/233691025-55deb1db-3e35-4589-8c55-4f859f8e41cd.jpg) | 
+| ![](Kenneth_Shelton_Workflow.png) | 
 | :--: |
 | <b>Figure 2.</b> City onboarding workflow. |
 
