@@ -1,0 +1,101 @@
+# Designing a Sustainable Open-Source Campus Resource Website for UIUC New Students
+
+Helsing He | IS 340: Integrative Project Management | Fall 2026
+
+## Abstract
+
+Starting university requires students to locate academic, administrative, transportation, housing, and everyday campus information across multiple websites. This project proposes a lightweight student resource website for incoming students at the University of Illinois Urbana-Champaign (UIUC). Rather than replacing existing university services, the website would organize reliable links and practical explanations around common student tasks. The proposed implementation uses HTML, CSS, JavaScript, GitHub, and GitHub Pages to reduce initial development and maintenance costs. This paper applies the project management concepts explored in IS 340, including working open, project scope, community formation, workflow mapping, technical debt, automation, and long-term project sustainability. An eight-week roadmap and a repeatable maintenance workflow define how the project could move from planning to deployment and ongoing improvement. The central argument is that the value of a campus resource website depends not only on its interface but also on the reliability of its information and the ability of future contributors to maintain it. The paper presents a project plan, not a claim of completed deployment or measured user outcomes.
+
+## 1. Project Motivation and Background
+
+As an international student at UIUC, I have experienced the challenge of learning how different campus services work while also adapting to a new academic environment. A student may need to find advising information, locate a campus building, understand transportation options, or identify where to get help. Official resources are valuable, but information is distributed across departmental websites, and unfamiliar terminology can make it difficult to determine which source is relevant. A useful resource should reduce the number of decisions a student must make before reaching the correct official page.
+
+The proposed website addresses this problem through information organization rather than creating another administrative system. For example, a student looking for academic support could begin with a short explanation of advising and tutoring, then follow a clearly labeled link to the appropriate university service. Someone learning to use campus transportation could find an introductory explanation and authoritative transit resources in one place. This design also accommodates users who are unfamiliar with English-language campus terminology by prioritizing plain language and descriptive navigation.
+
+The project is an appropriate application of project management because the technical implementation is only one component of its success. The information must be collected, verified, organized, reviewed, published, and maintained. A well-designed homepage would become less useful if the resources behind it were outdated. Therefore, the project is framed as a continuing information service rather than a one-time web design exercise.
+
+## 2. Project Vision and Scope
+
+The project vision is to create a publicly accessible, student-oriented entry point for essential campus resources. Its primary audience is incoming undergraduate students, especially international and transfer students who may be unfamiliar with university systems. Returning students could also use the website as a quick reference. The initial release would contain four resource categories: academic support, campus navigation and transportation, everyday campus life, and administrative or student support services. Each category would use concise explanations, official links, and a visible review date.
+
+The minimum viable product (MVP) would include a homepage, consistent navigation, categorized resource pages, mobile-responsive layouts, and a way to report incorrect information. Search or filtering could be introduced only if the number of resources makes navigation insufficient. A feedback link could direct users to a repository issue or a suitable public contact channel, without requiring a custom account system. The site would not collect student identification numbers, immigration documents, grades, or other sensitive information. Personalized advising, live transit tracking, authentication, and database-backed services are outside the initial scope.
+
+The Open Canvas approach helps connect this product vision to its users, resources, contributors, and sustainability requirements. The initial inputs would be public university information, a version-controlled repository, basic web development skills, and time for content review. Students would benefit from easier navigation, while volunteers could contribute corrections or usability improvements. A manageable scope is important: building a small resource guide that can be reliably maintained is preferable to promising a comprehensive platform that cannot be supported. Proposed acceptance criteria include usable navigation on desktop and mobile, working resource links, clear page headings, and documented review procedures. These criteria are targets for the development cycle rather than measured results.
+
+## 3. Working Open and Project Governance
+
+Working open means making the development process understandable and accessible before the product is finished. For this project, GitHub would provide a shared record of source files, documentation, changes, and outstanding tasks. Instead of keeping project decisions in private messages or local files, the repository would contain a README explaining the project's purpose, setup instructions, content standards, and contribution process. Public visibility would make it easier for future maintainers to understand why decisions were made and what remains unfinished.
+
+GitHub Issues would turn broad goals into manageable units of work. A homepage issue, for example, could specify navigation requirements, responsive layout expectations, and completion criteria. Other issues could cover missing resource categories, broken links, unclear descriptions, or accessibility improvements. Each issue should have a concise title, a description of the problem, an expected outcome, and relevant evidence. A project board with Backlog, Ready, In Progress, Review, and Done columns would make the status of these units visible. Work should move to Done only after the relevant acceptance criteria have been checked.
+
+A lightweight governance process is necessary even for a small project. The initial maintainer would prioritize work, review contributions, and approve releases. Contributors could suggest changes through issues or pull requests, but important content updates would require review against an official university source. A change that modifies a shared navigation component would receive broader testing than a spelling correction. Clear commit messages and small pull requests would help reviewers understand changes and make it easier to reverse a faulty update. The repository should also distinguish the independently maintained student guide from official UIUC communications.
+
+This approach makes openness practical rather than symbolic. A public repository without understandable documentation can still be difficult to contribute to. Mozilla's open leadership framework emphasizes intentional practices that support participation and collaboration (Mozilla, n.d.). By combining documentation, visible work, and explicit review responsibilities, the project would reduce dependence on one developer and create a clearer path for new contributors.
+
+## 4. Community Formation and Contribution
+
+The project would begin with a small community rather than assuming a large number of active contributors. Incoming students are the primary users, while experienced students, student organization members, and interested developers are potential contributors. Their knowledge differs: some understand campus services, some can identify confusing language, and others can improve the interface or code. A contribution process should accommodate these differences rather than require every participant to understand Git.
+
+A student who finds an outdated link should be able to report the page, describe the problem, and provide a corrected source if available. A more experienced contributor could edit a resource description or submit a pull request. Maintainers would verify the proposed correction, acknowledge the contribution, and update the issue status. For larger changes, such as adding a new resource category, the maintainer would first discuss the scope and evidence needed before accepting implementation work.
+
+Community formation is also a sustainability strategy. When students graduate or become busy, responsibilities can shift to other contributors if the repository contains adequate documentation. A short onboarding guide should explain where content lives, how to test the website locally, how to submit changes, and which sources are acceptable. Periodic review tasks can be assigned to volunteers without exposing private student information. The project should welcome useful contributions while discouraging promotional content, unsupported advice, and personal data. A contributor's proposal should be judged by its accuracy and value to students, not by their technical experience or status.
+
+## 5. Project Roadmap and Workflow
+
+The proposed development cycle follows the eight-week workflow established in the earlier project planning work. The first two weeks focus on identifying student needs, defining scope, and collecting authoritative resources. Week three produces an information architecture and interface design milestone. Weeks four and five focus on developing the initial pages and reusable layout components, with a functional draft targeted for the end of week five. Week six is reserved for testing and correcting the most significant problems. Week seven targets publication through GitHub Pages, while week eight focuses on feedback, documentation, and the next maintenance cycle.
+
+![Proposed eight-week project roadmap showing overlapping planning, design, development, testing and maintenance tasks.](Helsing_He_Roadmap.png)
+
+*Figure 1. Proposed eight-week roadmap. Bars represent planned activity rather than verified completion.*
+
+The sequence reflects dependencies between tasks. Resource categories should be established before navigation is finalized, and a functional draft should exist before usability testing. However, collecting resources can overlap with interface design, and documentation can begin before deployment. Breaking down work into smaller tasks makes progress observable and gives the maintainer opportunities to adjust the scope instead of discovering major issues immediately before release.
+
+![Proposed workflow from needs identification through review, deployment and maintenance, including a revision loop.](Helsing_He_Workflow.png)
+
+*Figure 2. Proposed development and maintenance workflow. Unsuccessful checks return work to revision; post-release feedback creates new issues.*
+
+The workflow would use a review gate before publishing. A change would first be tested locally, checked against the issue criteria, and reviewed for accurate links and accessible presentation. If the checks fail, it would return to revision. After publishing, user reports and scheduled checks would create new issues, producing an ongoing cycle. This design treats release as a transition to maintenance, not the end of the project.
+
+## 6. Technology Choices and Automation
+
+The initial technology stack deliberately avoids unnecessary infrastructure. HTML provides the semantic structure of pages, CSS controls visual consistency and responsive layouts, and JavaScript supports optional interactions such as filtering or a mobile navigation menu. Git stores the version history, GitHub supports collaboration, and GitHub Pages can publish a static site directly from the repository (GitHub, n.d.-a). A static architecture is appropriate because the initial product primarily presents information and does not require user accounts or server-side transactions.
+
+The proposed repository would separate resource pages, stylesheets, scripts, and image assets. Reusable CSS classes and consistent naming conventions would prevent each page from developing its own visual system. A small collection of resource metadata, including the official URL, category, source organization, and last review date, could eventually be stored in a structured JSON file if repeated manual updates become difficult. This would allow a future script to validate or render resource entries consistently. The project should introduce that change only when its maintenance benefits outweigh its complexity.
+
+Automation would initially target repetitive and predictable work. GitHub Pages can publish changes from a configured source branch, avoiding repeated manual file uploads. A future GitHub Actions workflow could run a link checker on a weekly schedule and when content is changed. The checker could identify invalid internal paths, HTTP errors, and links that require manual investigation. It should distinguish timeouts and access restrictions from confirmed broken links because an automated failure does not necessarily mean a resource is unavailable. A report or issue would help the maintainer prioritize follow-up rather than automatically removing the resource.
+
+Accessibility checks could also be included before a release. Basic automated checks may identify missing image alternatives or some markup problems, but a human should still test keyboard navigation, visible focus, heading order, and whether link descriptions make sense. W3C's preliminary accessibility evaluation guidance provides a useful starting point for this process (World Wide Web Consortium, n.d.). Automated deployment and testing should support human decision-making rather than replace content verification or usability review. GitHub's custom Pages workflow documentation provides an implementation path if the simple publishing configuration becomes insufficient (GitHub, n.d.-b).
+
+## 7. Technical Debt and Practical Challenges
+
+The earlier technical debt analysis selected simple web technologies because they reduce the initial barrier to development. Nevertheless, low initial complexity does not eliminate long-term costs. A static website may accumulate duplicated navigation markup, inconsistent CSS, and outdated links as more pages are added. JavaScript written for one browser behavior may also need adjustment as standards and devices change. These risks should be addressed through incremental maintenance rather than an immediate migration to a complex framework.
+
+One important source of debt is duplication. If the same navigation menu is manually copied into ten pages, changing a category name requires ten edits and creates opportunities for inconsistency. In the initial release, a documented navigation structure and a small number of pages can keep this manageable. If the site expands, shared templates or a lightweight static site generator could reduce duplication. The trigger for migration should be recurring maintenance difficulty, not the availability of a fashionable technology. Refactoring should preserve URLs and include regression checks so existing links continue to work.
+
+A second source of debt is information decay. Unlike a purely visual portfolio, a campus guide depends on the continuing accuracy of its references. Official websites may reorganize pages, services may change hours or eligibility, and policies can become outdated. An external URL may still return a successful HTTP response while its content has changed. Each resource should therefore have an assigned category and review date. High-impact content, such as administrative guidance, should direct students to official sources rather than provide potentially outdated definitive instructions.
+
+A third concern is scalability and hosting dependency. GitHub Pages is suitable for the proposed static MVP, but personalized services or substantial dynamic content would require additional infrastructure. Such expansion could introduce database migrations, access controls, hosting expenses, security obligations, and new technical dependencies. To preserve flexibility over a five-year horizon, the project would maintain portable source files, separate content from presentation where practical, and document any external services. The initial decision to avoid private student data reduces the risk and complexity of future maintenance.
+
+## 8. Sustainability, Evaluation, and Long-Term Planning
+
+The project would be evaluated using practical indicators rather than unsupported claims of impact. Before the first release, a small usability evaluation could ask prospective users to locate an academic resource, find transportation information, and report a misleading link. The maintainer could record whether participants complete the tasks, where they become confused, and what improvements they suggest. These observations would guide subsequent issues. No participant counts, completion rates, or performance results are claimed here because testing has not been verified as completed.
+
+Long-term indicators would include the proportion of resource entries reviewed on schedule, unresolved broken-link reports, the age of open issues, and the number of documented maintenance responsibilities. A proposed monthly content review and semester-level scope review would help identify project decay before it becomes severe. If a maintainer leaves, repository documentation and an explicit handover process would help a successor take responsibility. If nobody is available to maintain the guide, the site should communicate that its content may be outdated rather than imply continuous verification.
+
+Funding requirements for the initial static version are limited mainly to contributor time and maintenance effort. A custom domain or additional hosting would be optional and justified only by demonstrated benefits. The project should avoid expanding into expensive infrastructure before establishing a reliable content workflow. A sustainable result is not necessarily a larger website; it is a resource that remains useful, understandable, and maintainable within the available capacity.
+
+## 9. Conclusion
+
+The UIUC student resource website illustrates how a relatively simple technical project can raise substantial questions about governance, coordination, automation, and sustainability. A static website can provide a practical entry point to campus services, but its usefulness depends on accurate information and a repeatable process for maintaining it. Applying working open, community building, workflow mapping, and technical debt management helps connect the initial product with its long-term responsibilities.
+
+The most important project management decision is to keep the first release achievable while preserving options for future development. GitHub and basic web technologies would establish a transparent foundation; structured issues, review gates, and documented responsibilities would support collaboration. Automation would reduce repetitive work where appropriate while leaving content accuracy and user experience to human review. This project plan demonstrates that completing a website is not the same as completing its management. The real goal is to build a resource that future contributors can understand, improve, and responsibly sustain.
+
+## References
+
+GitHub. (n.d.-a). Getting started with GitHub Pages. GitHub Docs. https://docs.github.com/en/pages/getting-started-with-github-pages
+
+GitHub. (n.d.-b). Using custom workflows with GitHub Pages. GitHub Docs. https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages
+
+Mozilla. (n.d.). Open leadership map framework. https://mozilla.github.io/open-leadership-framework/framework/
+
+World Wide Web Consortium. (n.d.). Easy checks: A first review of web accessibility. Web Accessibility Initiative. https://www.w3.org/WAI/test-evaluate/preliminary/
