@@ -1,0 +1,135 @@
+# Lost2Found Campus Lost and Found Proposal
+
+Tergel Myagmarsaikhan, Fall 2026
+
+## Introduction and Project Vision
+
+I’ve lost multiple water bottles during my time on campus. That experience made me think about how hard it can be to know where to look. Someone might turn a bottle in at a front desk or post about it in a group chat the owner never sees. That’s why I chose Lost2Found, an open-source web app that would give students and staff one place to search for found items across campus. A finder would post a photo and tag the building. Someone claiming the item would privately describe a detail that only the owner is likely to know.
+
+My goal is to make posting a found item possible in about a minute while keeping the claim process credible. I would start in one busy building, such as the main library or the union, and work with its front desk to see how people actually post, search for, and retrieve items. Campus-wide coverage is the long-term goal. A small pilot would give me a chance to fix confusing steps and check how much work the system creates for the people reviewing claims.
+
+## Background and Related Approaches
+
+The University of Houston (n.d.) routes lost property through a central campus police repository. Its police department also offers an online lost-property report (University of Houston Police Department, n.d.). At the recreation center, someone claiming an item is asked to describe it in detail (University of Houston Campus Recreation, n.d.). Boise State University (n.d.) accepts a sufficiently detailed description as one way to establish ownership when identification is unavailable. These examples shaped two parts of my proposal. An online entry point gives people a clear place to start, and a private description helps the reviewer judge whether a claim is plausible.
+
+Before the pilot, I would agree with the participating desk on where items are held, who can approve a handoff and which items should go through existing campus procedures.
+
+## Proposed Solution and Open Canvas
+
+### Posting and Searching for an Item
+
+Suppose a student finds a blue water bottle in the library and drops it at the service desk. The finder would upload a photo, select the library and write a short description. They would leave the initials on the bottom out of the photo and the description so a reviewer has something to check. The form would remind finders to keep faces, names and identifying numbers out of public photos.
+
+The owner could open the search page, select the library and scan recent posts. If the bottle looks familiar, the owner would open the listing and submit a private claim describing the initials and, if needed, another detail such as a dent near the base. The site would show that the claim was received. It would also tell the owner how to check its status so that they know when pickup has been approved.
+
+### Reviewing a Claim and Returning the Item
+
+The app would save the claim and notify the finder. The reviewer would compare the private description with the physical item or with details recorded when it was turned in. A claim that only repeats the color visible in the photo may offer too little evidence. A claim that identifies the hidden initials gives the reviewer something specific to check. If the description is insufficient, the reviewer could deny the claim and leave the item available. If two claims arrive for the same bottle, approving one would prevent another approval while pickup is pending.
+
+An approved claim would tell the owner where to go and when the desk is open. The item would stay marked as awaiting pickup until the handoff is confirmed. If the owner never arrives, the designated reviewer could reopen the listing under the pilot desk’s procedure. Before the pilot I would agree with the desk on how to handle cases such as a finder who stops responding or an item that moves to another office. The app can record the latest status, and someone at the desk must be able to confirm where the item actually is.
+
+### Users and Community
+
+![Open Canvas with the campus lost-and-found problem, proposed solution, user and contributor profiles, channels, metrics and resources.](tergel-open-canvas.png)
+
+*Figure 1. Lost2Found Open Canvas, covering users, contributors, launch channels and resources.*
+
+The Open Canvas identifies students and staff as users and front desks as early partners. I would use QR posters at the pilot building and ask front-desk staff to point people to the site. Student organizations, group chats and campus social channels could help reach other buildings during rollout. For open-source contributions, I would post beginner-friendly GitHub issues and invite campus tech clubs and course project groups to help with coding, design, testing and documentation.
+
+## Project Roadmap and Team Roles
+
+The project would move from planning through posting, claiming, a one-building pilot and launch over ten weeks. Weeks 1–2 would define the scope and set up Flask, SQLite and Render. Weeks 3–4 would focus on uploading photos and tagging buildings. Weeks 5–6 would add search, private claims, finder notifications and approval or denial. During weeks 7–8, finders and owners would try the complete workflow in one building while the developer gathered feedback and fixed problems.
+
+![Ten-week swimlane for the developer, finder, owner, and app and host. The one-building pilot is in weeks seven and eight.](tergel-swimlane-workflow.png)
+
+*Figure 2. Campus lost-and-found swimlane showing responsibilities from planning through ongoing maintenance.*
+
+Before accepting real listings, I would rehearse with a fictional item. A finder would post from a phone, an owner would search and submit a claim, and a desk partner would find the matching item. I would also test a failed upload, a vague claim and a delayed pickup.
+
+Weeks 9–10 are the proposed campus launch window. I would expand if pilot participants can finish the claim and pickup process, private descriptions stay restricted, and the team can restore both database records and photos from backup. From month three onward, the maintainer would review feedback, check the backups and update the app and building list.
+
+One person could cover several roles during the pilot. The project lead would maintain the issue board and coordinate with the front desk. The developer would build and operate the app, and design or testing contributors would observe students trying it on phones and with keyboard navigation. The front-desk partner would explain how items are held and handed off. Finders and owners would test the steps that they would use on campus.
+
+After the pilot, the project lead and desk partner would review unfinished claims and the time staff spent helping users. If several owners went to the wrong desk, the team would revise the pickup instructions, then test another handoff before expanding.
+
+I would use that Agile feedback loop to give pilot participants a way to see what changed. For example, the team could record the corrected pickup directions in the release notes and ask the desk whether fewer people needed help during the next round.
+
+## Three Project Management Principles
+
+### Scope and Issue Management with Kanban
+
+The first release would cover photo posts, building search, private claims, finder decisions and an editable building list. My main tool for coordinating this work would be a Kanban board in GitHub Projects. Each issue would have a priority, an owner once assigned and a clear way to verify the result. Contributors could update their issues between meetings, so the project lead could see which tasks need help or review before the next pilot session.
+
+| Kanban column | What belongs there |
+| --- | --- |
+| Backlog | Proposed work that still needs to be prioritized, such as live notifications or advanced search. |
+| Ready | A prioritized issue with enough detail for a contributor to start and a clear criterion for closing it. |
+| In Progress | Work assigned to a contributor. The issue records any blocker that needs attention. |
+| In Review | A change is ready for a teammate to test. Code changes include a linked pull request. |
+| Done | A reviewer has verified the result, and the team has merged the fix or accepted the update. |
+
+For example, if a private claim description appeared on a public listing, I would move that issue to the top of Ready ahead of visual improvements. The contributor would reproduce the problem using a fictional listing and submit a pull request. To move the issue to Done, a reviewer would check that the claimant and authorized reviewer can read the description and that another user who opens the listing cannot. The public issue would describe the bug and its fix using fictional data.
+
+A good first issue would be improving the error message for an oversized photo. A reviewer could verify that the form explains the size limit and preserves the building and description already entered.
+
+### Version Control and Open Development
+
+I would use Git and GitHub so contributors could make changes on branches, submit pull requests and test changes before merging them. Each release would have notes describing visible changes and any steps needed to update a deployment. The source code, roadmap and general issues could be public. Production photos, claim text and contact details would stay in the app with access limited to authorized users. Reviewers could reproduce bugs with sample listings and fictional claims.
+
+### Documentation and Community Participation
+
+A README would help new contributors run the app locally. A short user guide would show students how to post or claim an item, and a maintainer guide would cover deploying updates, editing the building list, handling reports and restoring backups. I would use “good first issue” labels for small contributions such as improving instructions or testing forms. Brief open meetings around pilot milestones, with public notes on decisions, would give student contributors a way to participate between releases.
+
+## Technology Choices and Initial Technical Debt
+
+I would build the pilot with Python, Flask, SQLite and server-rendered HTML templates in one codebase. I would host it on Render with a paid persistent disk for photos and the SQLite file. Render’s regular service filesystem is temporary, so those files would need to live under the disk’s mount path (Render, n.d.). This setup keeps the initial technical debt low because the team has one app to learn, deploy and test. The main compromises are a single app instance, a host-specific disk setup and storage choices that would need work if the service grows.
+
+To limit that work, I would keep SQL queries and photo storage behind a small data-access layer, store photo identifiers instead of server-specific paths and keep the building list in the database. I would pin dependency versions for reproducible releases, schedule upgrades and record known shortcuts in GitHub. Tests would cover claim approval and denial, access to private details and the case where two claims are reviewed at the same time.
+
+A database-managed building list would let a maintainer rename a building or remove it from the posting form while retaining older listings. A stable photo identifier would let a listing refer to the same photo after a storage migration. For notifications, I would start by alerting the finder about an incoming claim and use pilot feedback to decide whether owners also need alerts.
+
+## Five Year Technical Debt and Maintenance
+
+In year one I would back up the database and photos from the start and compare monthly disk usage with the number of active listings. If high-resolution photos from closed listings take up much of the disk, resizing uploads and applying a retention policy could delay a storage upgrade. I would agree with the desk on how long to retain closed listings, photos and claim details.
+
+In years two and three I would reassess the storage setup. SQLite allows one writer at a time, so overlapping posts and claim updates could create delays (SQLite, n.d.). Render’s persistent disk also restricts the web service to one instance (Render, n.d.). I would track slow requests and lock errors during busy periods. Repeated write delays or demand for multiple instances would trigger a migration review.
+
+If growth requires a migration, I would move the records to PostgreSQL and the uploaded photos to object storage. I would rehearse with a copy of the database and photos, then compare the number of buildings, listings and claims before and after the move. I would also open a sample of listings and verify that active and returned items still show the right status and photo. During the production cutover I would schedule a short pause in posting and claim updates so the final copy would be consistent. The cost includes development time, the new services and any overlap while both setups are kept available for the switch.
+
+Through year five I would keep time in the maintenance schedule for Python, Flask and dependency upgrades. Python releases generally receive security fixes for five years from their release date, so an already older version could reach end of support sooner in the project (Python Software Foundation, n.d.). Small, tested upgrades would make it easier to identify compatibility problems. If hosting costs rise or the team changes providers, documented configuration and tested exports would make the code, records and photos easier to move.
+
+## Project Sustainability
+
+**People.** Lost2Found would need a designated app maintainer and a front-desk contact for each participating building. The maintainer would be responsible for the hosting account, releases and backups. The desk contact would keep pickup directions and hours current and tell the maintainer when property moves to a different desk. Before a student maintainer graduates or leaves, I would have the incoming maintainer use the project guide to run a test deployment and restore a backup. The handoff would also include reviewing access to the hosting account and private claim information.
+
+**Funding.** I would seek a campus sponsor, such as the library or Student Affairs, to cover recurring hosting, photo storage and backup costs. I would use the one-building pilot to estimate how disk usage and front-desk workload might change as more buildings join. Before expanding, the team would review the expected costs with the sponsor and confirm that the next desk has time to review claims and hand items back.
+
+**Operations.** The maintainer would schedule dependency updates and practice restoring the database and photos together. After an update, the maintainer could post a test item, review a claim and check that an existing listing and its photo still load. The desk contact would check pickup instructions when hours or locations change. I would use the Kanban board to assign maintenance work and record when it was verified. I would add another building once the pilot shows that owners can collect their items, private claims stay protected and the team can keep up with the work.
+
+## Evaluating Success
+
+I would track how many items are posted, how many are confirmed returned, the percentage returned and the typical time from posting to claim approval. I would report confirmed false claims separately from denied claims, since a denial could reflect missing information. I would also track community contributions, including bug reports, documentation and code. For the pilot, I would review those numbers with the front desk and ask students where they got stuck. If approvals are quick but few items are picked up, the handoff instructions would be the next thing to test.
+
+To measure returns, I would group listings by the week they were posted and give each group the same amount of time to be claimed and picked up. If 20 items were posted in one week and eight were confirmed returned within two weeks, that group would have a 40 percent return rate over the chosen period. I would keep approval time and pickup time separate. A long approval time would lead me to check whether reviewers are receiving notifications. A long pickup time would lead me to ask whether owners can find the desk or get there during operating hours.
+
+I would time a few first-time users making practice posts to see whether they can finish in about a minute. I would also check whether new contributors can complete a starter issue using the project’s documentation.
+
+## Conclusion
+
+Lost2Found would give students and staff a common place to search across campus buildings and a private way to show that an item is theirs. A one-building pilot would test whether that idea works in practice. A simple first release, a clear plan for maintaining it and a way to measure completed returns would guide the decision to expand.
+
+## References
+
+- Boise State University. (n.d.). Lost and Found Property (Policy 12160). [Source](https://www.boisestate.edu/policy/lost-and-found-property/)
+
+- Python Software Foundation. (n.d.). Security policy. Python Developer’s Guide. [Source](https://devguide.python.org/security/policy/)
+
+- Render. (n.d.). Persistent disks. [Source](https://render.com/docs/disks)
+
+- SQLite. (n.d.). Isolation in SQLite. [Source](https://www.sqlite.org/isolation.html)
+
+- University of Houston Campus Recreation. (n.d.). Lost and found. [Source](https://campusnet.uh.edu/recreation/member-services/lost-and-found/)
+
+- University of Houston Police Department. (n.d.). Report lost property. [Source](https://www.uh.edu/police/community-services/lost-and-found/lost-property/)
+
+- University of Houston. (n.d.). Disposition of lost and found personal property. [Source](https://m.uh.edu/policies/mapps/07-public-safety/070104/)
