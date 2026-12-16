@@ -44,8 +44,7 @@ Domain Experts and Educators: Open GitHub Issues to present clinical context, fl
 By removing barriers to contribution with clear documentation and modular notebooks, the project encourages a feedback loop between data scientists and public health professionals.
 
 Below is an open canvas to further understand the purpose.
-[photo here]
-
+![image of open canvas](https://github.com/livialin1/Project-Management/blob/main/FINAL%20PAPERS/LLopencanvas.png)
 ## Project Plan
 To take this project from a group class project, to a documented open-source web dashboard, the project follows a structured workflow with six phases. While the phases are organized sequentially to ensure data integrity before the launch of the dashboard, the open-source project allows further refinement as community feedback arrives.
 
@@ -74,7 +73,7 @@ Usability and accessibility testing are conducted with peers and target audience
 The project is published live on GitHub with the repository opened for public issues and pull requests. Post-launch maintenance focuses on verifying external data links, onboarding contributors interested in adding new FDA data, and refining accessibility features.
 
 Below is a workflow map to better understand the six phases.
-[photo here]
+![image of workflow map](https://github.com/livialin1/Project-Management/blob/main/FINAL%20PAPERS/LLworkflowmap.png)
 
 ## Key Findings
 
