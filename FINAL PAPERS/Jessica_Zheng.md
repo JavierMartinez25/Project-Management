@@ -1,8 +1,8 @@
 **Jessica Zheng**  
 **IS 340 – Project Management**  
 **December 15, 2026**
-#CreatorHub — An Open-Source Resource Platform for YouTube Content Creators
-##Introduction
+# CreatorHub — An Open-Source Resource Platform for YouTube Content Creators
+## Introduction
 Have you noticed how hard it is to become a content creator nowadays? It seems like almost everyone is creating content on YouTube, TikTok, and other social media platforms. Since these platforms are so easy to access, there is a lot more competition, and it can be difficult for smaller creators to get noticed. Even getting a few thousand views can be challenging, especially when you are just starting out.
 
 I recently started creating content myself, and most of my videos don't even reach 1,000 views. At first, I thought content creation was mostly about recording, editing, and posting videos. However, I realized that there is a lot more that goes into it. There are so many recommendations online about what equipment to buy, what editing software to use, and how to grow an audience. Some recommendations are useful, but others seem like advertisements where the creator is trying to earn commissions. This made me question how much of the advice online actually helps beginners.
@@ -11,7 +11,7 @@ That is what gave me the idea for CreatorHub. CreatorHub is a website where new 
 
 For this project, I want to explain how I would continue improving CreatorHub and eventually turn it into a community-supported open-source project. I will focus on concepts we learned in IS 340, including project planning, GitHub issue management, working open, automation, technical debt, and long-term sustainability.
 
-##Project Overview and Development
+## Project Overview and Development
 The main problem CreatorHub is trying to solve is that information about content creation is scattered across different platforms. Someone who wants to start a YouTube channel might watch one video about editing, read a Reddit post about equipment, and then search somewhere else for advice on getting more views. While there is a lot of information available, it can be difficult to figure out what is actually helpful. CreatorHub would organize these resources into one website so people can spend less time searching and more time creating content.
 
 I want CreatorHub to be useful for three main groups of people. The first group is aspiring creators who want to start making videos but don't know where to begin. The second group is beginner creators who have already uploaded some videos but need help with editing, planning, or growing their audience. The third group is current creators who want to improve their content, understand their analytics, or learn about new tools. Even though these groups have different experiences, I think they all could benefit from having a central place to find resources and learn from other creators.
@@ -24,7 +24,7 @@ For the technical side of CreatorHub, I decided to use WordPress to build the in
 
 However, WordPress also has some limitations. Certain features may require plugins, and customization can depend on the theme being used. If I want to add more advanced features later, I may need additional tools or custom development. I would still use GitHub to manage project tasks, documentation, and future improvements. GitHub would help organize the project even though the website itself is built using WordPress.
 
-##Project Planning and Workflow
+## Project Planning and Workflow
 One of the important things we learned in IS 340 is that planning is necessary before starting a project. Even though I have already created an initial WordPress website, I would still need a clear plan for expanding CreatorHub into a larger project. Without a plan, it would be easy to start adding different features without thinking about how much time they would take or whether they are actually needed. This is especially important for an open-source project because contributors may have different schedules and priorities.
 
 For CreatorHub, I created a six-week development roadmap. During the first week, I would focus on planning and figuring out what the website needs. This would include identifying the target audience, deciding which features are most important, and creating the initial GitHub issues. During the second week, I would review the WordPress setup, theme, plugins, and website navigation. I would also organize the pages and make sure the website structure is easy to understand. The third week would focus on improving the main website content. Instead of trying to add everything at once, I would start with important sections such as Getting Started, Content Planning, and Tools & Resources.
@@ -33,13 +33,16 @@ During the fourth week, I would focus on testing and collecting feedback. I woul
 
 Of course, I don't expect everything to go exactly according to this timeline. Some tasks might take longer than expected, especially if there are technical problems or not enough contributors. I would use GitHub milestones to track progress and adjust the schedule when necessary. I think having a roadmap is important because it gives everyone a general idea of what needs to be done, but I would still want to be flexible when problems come up.
 **Below is my proposed 6-week roadmap:**
+![CreatorHub Roadmap](Jessica_zheng_roadmap.png)
 
 Another important part of managing CreatorHub would be having a clear workflow. The workflow would start with planning and deciding what needs to be done. I would create GitHub issues for different tasks so contributors know what they are working on. After that, the development process would begin, which includes updating WordPress pages, adding resources, and improving the website's design. Once a feature is completed, it would be tested to make sure it works correctly.
 
 If there are any bugs or problems, contributors would work on fixing them before the changes are released. For WordPress content, I would review the changes before publishing them. For custom code or documentation stored on GitHub, contributors could submit pull requests for review. After the changes are released, the project would move into maintenance, where I would continue updating resources and collecting feedback. I think this workflow would help keep the project organized while still allowing changes when needed.
 **Below is my proposed 6-week workflow:**
 
-##Working Open and Project Management
+![CreatorHub Workflow](Jessica_zheng_workflow.png)
+
+## Working Open and Project Management
 One of the main concepts we learned in IS 340 is working open, which focuses on transparency, collaboration, and allowing others to contribute. Since I want CreatorHub to eventually become an open-source project, I think this concept is important. Instead of being the only person responsible for the website, I would like other people to be able to suggest improvements, share resources, and help maintain the project.
 
 To do this, I would create a public GitHub repository with a README file explaining what CreatorHub is, what the project is trying to accomplish, and how people can get involved. I would also include contributor guidelines so people know how to submit suggestions or report problems. Since not everyone knows how to code, I would want to make it possible for people to contribute in different ways. For example, content creators could share tutorials or equipment recommendations, developers could help with technical features, and designers could suggest improvements to the website's layout.
@@ -52,7 +55,7 @@ I would also use GitHub issues to organize the work. Instead of creating one lar
 
 For licensing, I would consider using the MIT License for original code that I make publicly available. However, I understand that using WordPress doesn't automatically make CreatorHub itself an open-source project. I would need to make the project's documentation, original resources, and any custom code available for others to contribute to. I think this would be a good way to slowly build the project into something that other people could help improve over time.
 
-##Automation, Technical Debt, and Challenges
+## Automation, Technical Debt, and Challenges
 Another concept we learned about in IS 340 is automation. Since CreatorHub would have different resources and links, it could become difficult to check everything manually as the project grows. One way I could use automation is by setting up a tool to check for broken links. Since the website would recommend editing software, tutorials, and other resources, some links might stop working over time. Instead of checking every link myself, I could use an automated process to identify problems so they can be reviewed and fixed.
 
 Automation could also help with WordPress maintenance. For example, I could use backup tools to protect the website's content and check for software updates. If CreatorHub eventually includes custom code stored on GitHub, I could also use GitHub Actions to run automated checks before changes are accepted. However, I don't think everything should be automated. Even if a link works, that doesn't mean the information is still accurate or helpful. Someone would still need to review the resources and decide whether they should remain on the website. I think automation would be useful for repetitive tasks, but human review would still be important.
@@ -63,7 +66,7 @@ To reduce these problems, I would try to limit the number of plugins I use and c
 
 One of the biggest challenges would also be keeping the content updated. YouTube regularly changes its features and policies, and editing software is constantly being updated. If the website contains outdated information, users might stop finding it useful. To address this, I would regularly review the resources and allow users to report outdated links or suggest better information. Another concern would be having limited contributors, since people may not always have time to participate. To manage that, I would prioritize the most important features first and divide tasks into smaller issues.
 
-##Long-Term Sustainability and Future Development
+## Long-Term Sustainability and Future Development
 One thing I learned from this class is that finishing a project doesn't mean the work is over. For CreatorHub, the biggest challenge would probably be keeping the website useful after the first version is released. Content creation changes all the time, especially with new editing tools, social media trends, and YouTube updates. If the website isn't updated regularly, people might stop using it.
 
 To keep CreatorHub going, I would focus on building a community of contributors who are interested in content creation. I would encourage users to suggest resources, report outdated information, and help improve existing guides. I would also try to make the project easy for new contributors to join by keeping the documentation simple and creating beginner-friendly GitHub issues.
@@ -78,7 +81,7 @@ After improving the first version of CreatorHub, I would like to continue adding
 
 I would also consider adding a section about YouTube analytics. This could explain basic information such as views, click-through rates, and audience retention in a way that beginners can understand. However, I wouldn't add all these features immediately. I would first collect feedback and see which features people are most interested in. This would help prevent the project from becoming too complicated.
 
-##Conclusion and Reflection
+## Conclusion and Reflection
 To conclude, CreatorHub is a website designed to make content creation resources easier to find and use. The goal is to support people who want to become YouTube content creators while also providing useful resources for those who are already creating content. I created an initial version using WordPress, but I would like to continue improving it and eventually turn it into a community-supported open-source project.
 
 Throughout this project, I focused on applying several concepts we learned in IS 340. Project planning and scope management helped me think about how to organize the six-week roadmap. GitHub issue management and working open showed me how contributors could work together and help improve the website. Automation, technical debt, and sustainability helped me understand the importance of maintaining the website after it is released.
@@ -89,7 +92,7 @@ Overall, this project helped me think about how much planning and management goe
 
 Right now I am using WordPress, but if in the future I do more editing and want to change things around, it could change.
 
-##References
+## References
 Alicea, B. (2026, August). Unit 1: Working Open and Project Awareness, Project Governance and Open Data [PowerPoint slides]. School of Information Sciences, University of Illinois Urbana-Champaign.
 Alicea, B. (2026, September). Unit 2: Community Building, Communities in Practice and Technical Debt [PowerPoint slides]. School of Information Sciences, University of Illinois Urbana-Champaign.
 Alicea, B. (2026, November). Unit 5: Project Lifecycle and Sustainability, Automation, Design, and Practice [PowerPoint slides]. School of Information Sciences, University of Illinois Urbana-Champaign.
