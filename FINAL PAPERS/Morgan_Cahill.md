@@ -2,6 +2,7 @@
 
 **Morgan Cahill**  
 IS 340
+Fall 2026
 
 ## Introduction
 
@@ -75,7 +76,8 @@ Even with a clear roadmap, tasks often turn out to be bigger than expected once 
 
 To easily identify bottlenecks and so everyone on a project is on the same page regarding how their individual tasks connect, it is best to create a workflow map. I mapped out a nine-month workflow that stages the app through distinct phases and milestones so that development can be organized from initial research to launch (Figure 1).
 
-![Figure 1. Nine-month workflow map for the accessible mobile health app.](./workflow_diagram.png)
+<img width="595" height="285" alt="workflow_diagram" src="https://github.com/user-attachments/assets/3bf02a71-0f17-4328-a13b-d84e8a0798e7" />
+
 
 **Figure 1.** Nine-month workflow map for the accessible mobile health app.
 
